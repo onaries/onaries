@@ -23,18 +23,22 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=onaries&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=onaries&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" height="180" />
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" height="180" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=onaries&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=onaries&theme=tokyonight&hide_border=true" />
 </div>
 
 <br>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=onaries&theme=tokyo-night&hide_border=true" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./snake/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./snake/github-snake.svg" />
+    <img alt="contribution snake" src="./snake/github-snake-dark.svg" />
+  </picture>
 </div>
 
 <!--
